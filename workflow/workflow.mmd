@@ -1,0 +1,17 @@
+flowchart TD
+    A[Portfolio candidates or approved work] --> B[Intake capacity input record]
+    B --> C[Classify work by team, date, dependency, milestone, and constraint]
+    C --> D{Minimum evidence present?}
+    D -- No --> E[Return targeted intake questions]
+    D -- Yes --> F[Capacity pressure screen]
+    F --> G[Dependency conflict screen]
+    G --> H[Milestone risk screen]
+    H --> I[Build sequencing scenarios]
+    I --> J{Scenario viable?}
+    J -- No --> K[Flag blocker, assumption, or missing decision]
+    J -- Yes --> L[Compare tradeoffs: defer, accelerate, split, resequence, reduce scope]
+    K --> L
+    L --> M[Create executive tradeoff summary]
+    M --> N{Human decision required}
+    N --> O[Hand to Executive Portfolio Review Pack Builder]
+    N --> P[Hand actions to PMO Governance Operations Log]

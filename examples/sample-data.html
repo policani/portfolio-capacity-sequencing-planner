@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sample Data - Portfolio Capacity Sequencing Planner</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; max-width: 1180px; margin: 40px auto; padding: 0 24px; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 14px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px; vertical-align: top; }
+    th { background: #f3f4f6; text-align: left; }
+    .note { background: #f9fafb; border-left: 4px solid #6b7280; padding: 12px 16px; }
+  </style>
+</head>
+<body>
+  <h1>Sample Data</h1>
+  <p class="note">All data is synthetic. This example uses 12 initiatives, four shared engineering teams, three fixed launch windows, two regulatory deadlines, and five dependencies.</p>
+
+  <h2>Shared teams</h2>
+  <table>
+    <tr><th>Team</th><th>Capacity note</th><th>Constraint</th></tr>
+    <tr><td>Team Alpha - Platform</td><td>Can support two medium efforts per quarter or one high effort plus one low effort.</td><td>Critical for shared platform upgrades.</td></tr>
+    <tr><td>Team Beta - Data</td><td>Currently saturated in Q2 because of reporting and migration work.</td><td>Required for regulatory evidence and analytics.</td></tr>
+    <tr><td>Team Gamma - Application</td><td>Can support two parallel medium efforts if dependencies are ready.</td><td>Blocked when platform APIs are incomplete.</td></tr>
+    <tr><td>Team Delta - Release</td><td>Owns release train, environments, and launch windows.</td><td>Cannot support more than one major launch per window.</td></tr>
+  </table>
+
+  <h2>Portfolio initiatives</h2>
+  <table>
+    <tr><th>ID</th><th>Initiative</th><th>Status</th><th>Priority signal</th><th>Teams needed</th><th>Target / fixed date</th><th>Dependency</th><th>Exposure</th></tr>
+    <tr><td>I-01</td><td>Regulatory Reporting Evidence</td><td>Approved</td><td>Mandated</td><td>Beta high, Delta low</td><td>Regulatory deadline: June 30</td><td>Needs I-04 data model</td><td>Compliance</td></tr>
+    <tr><td>I-02</td><td>Customer Portal Refresh</td><td>Candidate</td><td>High value</td><td>Gamma high, Delta medium</td><td>Launch window: July 15</td><td>Needs I-05 platform API</td><td>Customer</td></tr>
+    <tr><td>I-03</td><td>Billing Defect Reduction</td><td>Approved</td><td>Operational risk</td><td>Gamma medium, Beta low</td><td>Target: Q2</td><td>None</td><td>Operational</td></tr>
+    <tr><td>I-04</td><td>Enterprise Data Model</td><td>In-flight</td><td>Foundational</td><td>Beta high, Alpha medium</td><td>Target: May 30</td><td>Predecessor for I-01 and I-08</td><td>Dependency</td></tr>
+    <tr><td>I-05</td><td>Platform API Modernization</td><td>In-flight</td><td>Foundational</td><td>Alpha high</td><td>Target: June 15</td><td>Predecessor for I-02 and I-09</td><td>Dependency</td></tr>
+    <tr><td>I-06</td><td>Partner Launch Readiness</td><td>Approved</td><td>Committed</td><td>Delta high, Gamma low</td><td>Launch window: Aug 20</td><td>Needs I-09 authentication</td><td>Partner</td></tr>
+    <tr><td>I-07</td><td>Internal Workflow Automation</td><td>Candidate</td><td>Efficiency</td><td>Alpha medium, Gamma medium</td><td>Target: Q3</td><td>None</td><td>Productivity</td></tr>
+    <tr><td>I-08</td><td>Executive Metrics Dashboard</td><td>Candidate</td><td>Executive visibility</td><td>Beta medium</td><td>Launch window: July 15</td><td>Needs I-04 data model</td><td>Executive</td></tr>
+    <tr><td>I-09</td><td>Authentication Upgrade</td><td>Approved</td><td>Security risk</td><td>Alpha medium, Gamma medium</td><td>Target: July 31</td><td>Needs I-05 API modernization</td><td>Security</td></tr>
+    <tr><td>I-10</td><td>Contractual Client Export</td><td>Approved</td><td>Contractual</td><td>Beta medium, Delta low</td><td>Regulatory/contract date: Sept 15</td><td>Needs I-04 data model</td><td>Contract</td></tr>
+    <tr><td>I-11</td><td>Mobile Feature Pilot</td><td>Candidate</td><td>Growth</td><td>Gamma high, Delta medium</td><td>Launch window: Aug 20</td><td>Needs I-09 authentication</td><td>Revenue option</td></tr>
+    <tr><td>I-12</td><td>Archive Cleanup</td><td>Candidate</td><td>Risk reduction</td><td>Beta low</td><td>Target: Q3</td><td>None</td><td>Operational</td></tr>
+  </table>
+
+  <h2>Explicit dependencies</h2>
+  <ol>
+    <li>I-01 depends on I-04.</li>
+    <li>I-08 depends on I-04.</li>
+    <li>I-02 depends on I-05.</li>
+    <li>I-09 depends on I-05.</li>
+    <li>I-06 and I-11 depend on I-09.</li>
+  </ol>
+</body>
+</html>

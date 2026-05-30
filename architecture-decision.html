@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Architecture Decision - Portfolio Capacity Sequencing Planner</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; max-width: 960px; margin: 40px auto; padding: 0 24px; color: #1f2937; }
+    h1, h2 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0; }
+    th, td { border: 1px solid #d1d5db; padding: 10px; vertical-align: top; }
+    th { background: #f3f4f6; text-align: left; }
+    .note { background: #f9fafb; border-left: 4px solid #6b7280; padding: 12px 16px; }
+  </style>
+</head>
+<body>
+  <h1>Architecture Decision</h1>
+  <p><strong>Module:</strong> Portfolio Capacity Sequencing Planner</p>
+  <p class="note">Decision: create a compact ChatGPT Project runtime that owns constrained sequencing between prioritization/charter inputs and executive review packaging. The package should expose capacity and dependency tradeoffs without pretending to be a PPM system or autonomous scheduling tool.</p>
+
+  <table>
+    <tr><th>Decision area</th><th>Architecture decision</th></tr>
+    <tr><td>1. Operating problem</td><td>Portfolio commitments often collide because priority decisions are made without a clear view of shared capacity, milestone coupling, dependency chains, and what must move when new work is approved.</td></tr>
+    <tr><td>2. Existing adjacent modules</td><td>AI Opportunity Intelligence Review System, Business Case System, Project Charter Initiation Agent, Portfolio Prioritization Scoring Agent, Executive Portfolio Review Pack Builder, and PMO Governance Operations Log.</td></tr>
+    <tr><td>3. What's missing</td><td>A focused sequencing layer that tests approved or candidate work against capacity, dependencies, dates, and milestone exposure before executive review.</td></tr>
+    <tr><td>4. Portfolio lifecycle position</td><td>After prioritization and charter formation; before executive scenario review and governance follow-through.</td></tr>
+    <tr><td>5. This module owns</td><td>Capacity pressure views, dependency conflict summaries, milestone risk views, sequencing scenarios, deferral/acceleration options, split-scope options, and decision questions.</td></tr>
+    <tr><td>6. Adjacent modules own</td><td>Opportunity intelligence owns early idea proof; Business Case System owns investment logic; Project Charter Initiation Agent owns charter readiness; Portfolio Prioritization Scoring Agent owns scoring; Executive Portfolio Review Pack Builder owns leadership-ready packaging; PMO Governance Operations Log owns follow-up.</td></tr>
+    <tr><td>7. Accepted inputs</td><td>Candidate or approved initiative lists, portfolio scoring outputs, charter data, milestone lists, dependency notes, team-capacity notes, launch windows, regulatory deadlines, and governance questions.</td></tr>
+    <tr><td>8. Produced outputs</td><td>Three to five sequencing scenarios, capacity and dependency conflict views, milestone exposure notes, candidate recommendation for review, assumptions, and human decision questions.</td></tr>
+    <tr><td>9. Downstream handoffs</td><td>Scenario summaries and decision questions to Executive Portfolio Review Pack Builder; approved actions, owners, follow-ups, and carry-forward risks to PMO Governance Operations Log.</td></tr>
+    <tr><td>10. Human-owned decisions</td><td>Priority, funding, staffing, schedule changes, risk acceptance, stakeholder communications, and system-of-record updates remain human-owned.</td></tr>
+    <tr><td>11. Non-overlap boundary</td><td>The module does not score priorities, write full business cases, create charters, run status meetings, maintain logs, or approve decisions. It uses those artifacts as inputs and produces sequencing evidence for review.</td></tr>
+  </table>
+</body>
+</html>

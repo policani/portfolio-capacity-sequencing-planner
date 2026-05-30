@@ -1,0 +1,21 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary exports
+*.tmp
+*.bak
+*.log
+
+# Local archives
+*.zip
+
+# Python cache if local tooling is added later
+__pycache__/
+*.pyc
