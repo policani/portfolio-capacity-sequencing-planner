@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Sample Output - Portfolio Capacity Sequencing Planner</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.5; max-width: 1180px; margin: 40px auto; padding: 0 24px; color: #1f2937; }
+    h1, h2, h3 { color: #111827; }
+    table { border-collapse: collapse; width: 100%; margin: 18px 0; font-size: 14px; }
+    th, td { border: 1px solid #d1d5db; padding: 8px; vertical-align: top; }
+    th { background: #f3f4f6; text-align: left; }
+    .note { background: #f9fafb; border-left: 4px solid #6b7280; padding: 12px 16px; }
+  </style>
+</head>
+<body>
+  <h1>Sample Output</h1>
+  <p class="note">Synthetic output. This is a sequencing recommendation for human review, not an approval or resource commitment.</p>
+
+  <h2>Situation</h2>
+  <p>The portfolio has 12 initiatives competing for four shared engineering teams. The main constraints are Team Beta capacity in Q2, Team Alpha dependency work for API and data foundations, and Team Delta release capacity across the July 15 and Aug 20 launch windows.</p>
+
+  <h2>Capacity pressure view</h2>
+  <table>
+    <tr><th>Team</th><th>Pressure</th><th>Evidence</th><th>Implication</th></tr>
+    <tr><td>Team Alpha - Platform</td><td>High</td><td>I-04, I-05, I-07, I-09 all need platform capacity.</td><td>API modernization and authentication should not be crowded by discretionary automation.</td></tr>
+    <tr><td>Team Beta - Data</td><td>Saturated</td><td>I-01, I-04, I-08, I-10, I-12 all draw on Beta.</td><td>Regulatory and contractual work need protected data capacity.</td></tr>
+    <tr><td>Team Gamma - Application</td><td>High</td><td>I-02, I-03, I-06, I-07, I-09, I-11 compete for application capacity.</td><td>Customer Portal Refresh and Mobile Feature Pilot cannot both be accelerated without tradeoff.</td></tr>
+    <tr><td>Team Delta - Release</td><td>High near launch windows</td><td>July 15 and Aug 20 each have multiple candidate launches.</td><td>Only one major launch per window should be assumed unless release capacity is changed.</td></tr>
+  </table>
+
+  <h2>Dependency conflict summary</h2>
+  <table>
+    <tr><th>Conflict</th><th>Affected initiatives</th><th>Sequencing implication</th><th>Decision question</th></tr>
+    <tr><td>I-01 and I-08 depend on I-04.</td><td>I-01, I-04, I-08</td><td>Regulatory Reporting Evidence must be sequenced ahead of Executive Metrics Dashboard if Beta remains saturated.</td><td>Should I-08 move after the June 30 regulatory deadline?</td></tr>
+    <tr><td>I-02 and I-09 depend on I-05.</td><td>I-02, I-05, I-09</td><td>Customer Portal Refresh cannot credibly hit July 15 if API modernization slips.</td><td>Should the July 15 slot be reserved for I-02 only after I-05 readiness is confirmed?</td></tr>
+    <tr><td>I-06 and I-11 depend on I-09.</td><td>I-06, I-09, I-11</td><td>The Aug 20 window has a downstream dependency on authentication readiness.</td><td>Should partner readiness take precedence over the mobile pilot?</td></tr>
+  </table>
+
+  <h2>Sequencing scenarios</h2>
+  <table>
+    <tr><th>Scenario</th><th>Intent</th><th>Protects</th><th>Moves / defers / splits</th><th>Tradeoff</th></tr>
+    <tr><td>1. Baseline continuity</td><td>Preserve current commitments with minimal disruption.</td><td>I-01, I-03, I-04, I-05, I-06, I-09, I-10.</td><td>Defer I-07 and I-12; keep I-08 and I-11 as candidates; I-02 proceeds only if I-05 is ready by June 15.</td><td>Maintains commitments but leaves July launch confidence dependent on API readiness.</td></tr>
+    <tr><td>2. Risk reduction</td><td>Protect regulatory, contractual, and dependency-critical work.</td><td>I-01, I-04, I-05, I-09, I-10, I-06.</td><td>Move I-02 out of July unless API readiness is confirmed; defer I-08, I-11, and I-07; schedule I-12 only if Beta has residual capacity.</td><td>Best compliance and dependency protection, but delays visible customer and executive-facing work.</td></tr>
+    <tr><td>3. Value acceleration / date protection</td><td>Attempt July customer value while protecting mandatory work.</td><td>I-01, I-04, I-05, I-02, I-09.</td><td>Split I-02 into minimum launch scope; defer I-08 and I-07; push I-11 behind I-06; protect I-10 after I-01.</td><td>Creates customer-facing progress, but increases Gamma and Delta pressure and requires scope discipline.</td></tr>
+  </table>
+
+  <h2>Most defensible option for review</h2>
+  <p><strong>Candidate recommendation:</strong> Scenario 2 is the most defensible based on current facts because it protects mandatory and dependency-critical work while reducing the risk that discretionary launches consume saturated Beta or release capacity. Confidence is medium because capacity is expressed in bands rather than confirmed team allocations.</p>
+
+  <h2>Human decisions required</h2>
+  <ol>
+    <li>Confirm whether I-01 and I-10 are mandatory protected work.</li>
+    <li>Decide whether I-02 may split to a smaller July launch or should move after API readiness is proven.</li>
+    <li>Decide whether I-06 partner readiness outranks I-11 mobile pilot for the Aug 20 launch window.</li>
+    <li>Confirm whether additional Beta or Delta capacity is available or whether lower-priority work must move.</li>
+  </ol>
+
+  <h2>Handoff</h2>
+  <ul>
+    <li><strong>Executive Portfolio Review Pack Builder:</strong> Send scenario comparison, capacity pressure view, milestone exposure, candidate recommendation, assumptions, and decision questions.</li>
+    <li><strong>PMO Governance Operations Log:</strong> Log owner follow-ups for API readiness, data model completion, July launch decision, Aug 20 launch priority, and capacity confirmation.</li>
+  </ul>
+</body>
+</html>
