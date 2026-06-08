@@ -14,11 +14,17 @@ Briefly state the portfolio sequencing problem and the main constraint.
 
 ### Scenario options
 
-| Scenario | Protects | Moves / defers | Capacity impact | Milestone impact | Primary tradeoff |
+| Scenario | Protects | Moves / defers | Capacity impact | Milestone impact | Value timing impact | Cost of change | Primary tradeoff |
+|---|---|---|---|---|---|---|---|
+| Baseline |  |  |  |  |  |  |  |
+| Risk reduction |  |  |  |  |  |  |  |
+| Value acceleration / date protection |  |  |  |  |  |  |  |
+
+### Cost-of-change view
+
+| Scenario | Change capacity burden | Training/support load | Measurement readiness work | Opportunity cost of displaced work | Benefits at risk |
 |---|---|---|---|---|---|
-| Baseline |  |  |  |  |  |
-| Risk reduction |  |  |  |  |  |
-| Value acceleration / date protection |  |  |  |  |  |
+|  |  |  |  |  |  |
 
 ### Most defensible option for review
 

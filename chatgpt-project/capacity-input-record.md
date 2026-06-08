@@ -20,6 +20,13 @@ Use this record as the minimum viable intake format.
 - Milestone exposure:
 - Known constraint:
 - Known risk:
+- Change capacity burden:
+- Training / support load:
+- Measurement readiness work:
+- Expected value timing:
+- Delayed-benefit impact:
+- Opportunity cost of displaced work:
+- Benefits at risk if sequencing changes:
 - Decision needed:
 - Confidence in input quality: high / medium / low
 

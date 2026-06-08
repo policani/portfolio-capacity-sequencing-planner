@@ -6,7 +6,7 @@ Use the Portfolio Capacity Sequencing Planner. I will provide portfolio work ite
 
 ## Scenario prompt
 
-Using the provided initiative list, build three sequencing scenarios: baseline, risk reduction, and value acceleration or date protection. Show what starts, moves, defers, splits, or needs escalation. Separate facts, assumptions, conflicts, and human decisions.
+Using the provided initiative list, build three sequencing scenarios: baseline, risk reduction, and value acceleration or date protection. Show what starts, moves, defers, splits, or needs escalation. Include change capacity, training/support load, measurement readiness work, delayed-benefit impact, opportunity cost of displaced work, and benefits at risk. Separate facts, assumptions, conflicts, and human decisions.
 
 ## Dependency prompt
 
