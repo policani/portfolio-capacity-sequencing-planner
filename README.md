@@ -161,6 +161,10 @@ This package is a decision-support aid. It helps structure analysis, surface con
 
 This module fills the gap between priority scoring and executive review. The Portfolio Prioritization Scoring Agent can tell leaders what appears more important; this module tests what can realistically fit, what collides, and what tradeoffs must be acknowledged. The Project Charter Initiation Agent can provide milestone and dependency facts. The Executive Portfolio Review Pack Builder receives clean scenario summaries. The PMO Governance Operations Log captures follow-up actions after leaders decide.
 
+## License
+
+Source code and scripts are licensed under MIT. Documentation, prompts, templates, examples, and other non-code materials are licensed under CC BY 4.0 with attribution to Marco Policani. See `LICENSE.md`.
+
 ## Search keywords
 
 portfolio capacity planning, portfolio sequencing, PMO capacity governance, executive portfolio review, program sequencing, constrained portfolio planning, dependency conflict review, milestone risk review, project portfolio management, human governed AI, AI assisted PMO, delivery capacity tradeoffs, portfolio governance, resource constraint planning, launch window planning, regulatory milestone planning.
