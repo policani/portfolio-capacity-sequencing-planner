@@ -11,6 +11,8 @@
 | Capacity effect | Pressure relieved or created. |
 | Dependency effect | Conflicts resolved or introduced. |
 | Milestone exposure | Dates protected or placed at risk. |
+| Value timing impact | Benefits accelerated, delayed, protected, or placed at risk. |
+| Cost of change | Change capacity, training/support load, measurement readiness work, and opportunity cost of displaced work. |
 | Tradeoff | The real cost of the scenario. |
 | Assumptions | Conditions that must be true. |
 | Decision questions | Human choices required. |
@@ -24,6 +26,8 @@ After building scenarios, compare them across:
 - Date protection
 - Dependency integrity
 - Value preservation
+- Value timing and benefits at risk
+- Change capacity and opportunity cost
 - Disruption level
 - Residual risk
 - Decision clarity
